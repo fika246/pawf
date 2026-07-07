@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffdbe8, #ffeaf4, #f8dfff);
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 360px;
+    background: linear-gradient(180deg, #fff0f6, #ffe4ee);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    padding: 24px;
+    box-shadow:
+        0 20px 45px rgba(255, 182, 193, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.calc-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calc-header h1 {
+    font-size: 30px;
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: #c0617d;
+    letter-spacing: 0.5px;
+}
+
+.calc-header p {
+    font-size: 14px;
+    color: #d48aa0;
+}
+
+#display {
+    width: 100%;
+    height: 78px;
+    border: 2px solid #ffd3e2;
+    outline: none;
+    border-radius: 22px;
+    margin-bottom: 20px;
+    padding: 15px 18px;
+    font-size: 30px;
+    text-align: right;
+    background: #fff9fc;
+    color: #b25474;
+    box-shadow: inset 0 4px 10px rgba(255, 192, 203, 0.15);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.btn {
+    height: 62px;
+    border: none;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(180deg, #fff8fb, #ffeef5);
+    color: #b56a84;
+    transition: all 0.2s ease;
+    box-shadow:
+        0 8px 16px rgba(255, 182, 193, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.03);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-op {
+    background: linear-gradient(180deg, #f9d8e8, #f5c2dc);
+    color: #9d4d6b;
+}
+
+.btn-clear {
+    background: linear-gradient(180deg, #ffb7d5, #ff9fc6);
+    color: white;
+}
+
+.btn-equal {
+    background: linear-gradient(180deg, #ff8fba, #f472a7);
+    color: white;
+    grid-row: span 2;
+    height: 138px;
+    box-shadow:
+        0 10px 20px rgba(244, 114, 167, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.zero {
+    grid-column: span 2;
+}

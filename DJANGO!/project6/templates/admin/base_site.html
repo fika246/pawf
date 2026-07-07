@@ -1,0 +1,28 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}
+Django Blog Admin
+{% endblock %}
+
+{% block branding %}
+
+<h1 id="site-name">
+
+<a href="/admin/" style="text-decoration:none;color:#4F6F52;font-weight:700;">
+
+🌿 Django Blog Admin
+
+</a>
+
+</h1>
+
+{% endblock %}
+
+{% block extrastyle %}
+
+{{ block.super }}
+
+<link rel="stylesheet" href="{% static 'css/admin.css' %}">
+
+{% endblock %}

@@ -1,0 +1,182 @@
+:root{
+    --bg:#FFF7FB;
+    --card:#ffffff;
+    --primary:#E88AB8;
+    --hover:#D96DA5;
+    --text:#4B4453;
+    --border:#F5DDE8;
+    --muted:#7D7485;
+}
+
+body{
+    background:var(--bg);
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+}
+
+/* HEADER */
+
+#header{
+    background:#ffffff;
+    border-bottom:1px solid var(--border);
+    box-shadow:0 6px 20px rgba(232,138,184,.12);
+}
+
+#site-name a{
+    color:var(--primary)!important;
+    font-size:30px;
+    font-weight:700;
+}
+
+#user-tools{
+    color:var(--muted);
+}
+
+#user-tools a{
+    color:var(--primary)!important;
+}
+
+/* CARD */
+
+.module{
+
+    background:white;
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(232,138,184,.12);
+
+    margin-bottom:30px;
+
+}
+
+/* TABLE */
+
+th{
+
+    background:#FCE7F3;
+
+    color:var(--text);
+
+}
+
+td{
+
+    background:white;
+
+    color:var(--text);
+
+}
+
+tr:hover td{
+
+    background:#FFF0F7;
+
+}
+
+/* LINK */
+
+a{
+
+    color:#D96DA5;
+
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    color:#C95A95;
+
+}
+
+/* BUTTON */
+
+.button,
+input[type=submit],
+.submit-row input{
+
+    background:linear-gradient(
+        135deg,
+        #F4A7C8,
+        #E88AB8
+    );
+
+    border:none;
+
+    border-radius:14px;
+
+    color:white;
+
+    padding:11px 22px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.button:hover,
+.submit-row input:hover{
+
+    transform:translateY(-2px);
+
+    background:linear-gradient(
+        135deg,
+        #E88AB8,
+        #D96DA5
+    );
+
+}
+
+/* INPUT */
+
+input,
+textarea,
+select{
+
+    border-radius:14px!important;
+
+    border:2px solid var(--border)!important;
+
+    background:#FFFDFE;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border-color:#E88AB8!important;
+
+    box-shadow:0 0 0 4px rgba(232,138,184,.15);
+
+}
+
+/* BREADCRUMB */
+
+.breadcrumbs{
+
+    background:#FCE7F3!important;
+
+    color:var(--text)!important;
+
+}
+
+/* FIELDSET */
+
+fieldset{
+
+    border:none;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(232,138,184,.08);
+
+}

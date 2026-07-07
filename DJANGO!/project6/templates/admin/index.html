@@ -1,0 +1,58 @@
+{% extends "admin/base_site.html" %}
+{% load i18n static %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h1 class="dashboard-title">
+        Dashboard
+    </h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📝 Posts</h3>
+            <p>Kelola semua artikel blog.</p>
+
+            <a href="/admin/blog/post/" class="btn">
+                Lihat Post
+            </a>
+
+        </div>
+
+        <div class="card">
+            <h3>➕ Tambah Artikel</h3>
+            <p>Buat artikel baru.</p>
+
+            <a href="/admin/blog/post/add/" class="btn">
+                Tambah
+            </a>
+
+        </div>
+
+        <div class="card">
+            <h3>👤 Users</h3>
+            <p>Kelola akun pengguna.</p>
+
+            <a href="/admin/auth/user/" class="btn">
+                Users
+            </a>
+
+        </div>
+
+        <div class="card">
+            <h3>⚙ Groups</h3>
+            <p>Atur permission.</p>
+
+            <a href="/admin/auth/group/" class="btn">
+                Groups
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

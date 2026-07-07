@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="detail-card">
+
+<h1>
+
+{{ post.title }}
+
+</h1>
+
+<div class="detail-author">
+
+👤 {{ post.author }}
+
+</div>
+
+<div class="divider"></div>
+
+<p>
+
+{{ post.body|linebreaks }}
+
+</p>
+
+<a href="/" class="back-btn">
+
+← Back
+
+</a>
+
+</div>
+
+{% endblock %}
